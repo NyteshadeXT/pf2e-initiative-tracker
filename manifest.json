@@ -1,0 +1,10 @@
+{
+    "id": "pf2e-initiative-tracker",
+    "name": "PF2e Initiative Tracker",
+    "version": "0.1.0",
+    "minAppVersion": "1.7.2",
+    "author": "Jeremy Valentine and contributors",
+    "description": "Pathfinder 2e Remaster encounters and initiative for Obsidian.",
+    "authorUrl": "https://github.com/valentine195/obsidian-initiative-tracker",
+    "isDesktopOnly": false
+}
